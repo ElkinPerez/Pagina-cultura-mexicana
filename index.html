@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="Javascript/scripts.js" defer></script>
+    <title>Conoce la cultura mexicana</title>
+</head>
+<body>
+
+    <!----------- Encabezado ------------->
+
+    <header>
+
+        <button class="hamburguesa" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+            <span class="hamburguesa__line"></span>
+            <span class="hamburguesa__line"></span>
+            <span class="hamburguesa__line"></span>
+        </button>
+
+        <nav id="main-nav" class="menu" role="navigation">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="Acerca_de.html" class="nav-link">Acerca de</a>
+            <a href="Festivales.html" class="nav-link">Festivales</a>
+            <a href="Gastronomia.html" class="nav-link">Cultura</a>
+        </nav>
+
+        <a href="index.html" class="logo">
+            <img src="images/Logo.png" alt="Logo de la empresa">
+        </a>
+        <div class="busqueda">
+            <a href="#">
+              <img src="images/Lupa.png" alt="Lupa de busqueda">      
+            </a>
+            <input type="search" placeholder="Buscar">       
+        </div>
+        <div class="idioma">
+            <span class="es">ES</span>
+            <input type="checkbox" class="check">
+            <span class="en">EN</span>
+        </div>
+ 
+    </header>
+
+    <!-------- Bloques laterales ----------->
+
+    <div class="bloque-izquierdo"></div>
+    <div class="bloque-derecho"></div>
+
+    <!-------- Mensaje ----------->
+
+    <div id="mensaje-bienvenida"></div>
+
+
+    <!------------ Contenido --------------->
+
+    <main>
+       <section class="titulo">
+            <div class="slider">
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+                <img src="images/Imagen Principal.png" alt="Cultura mexicana 1" class="slide activa">
+                <img src="images/Festivales.jpg" alt="Cultura mexicana 2" class="slide">
+                <img src="images/Gastronomia.png" alt="Cultura mexicana 3" class="slide">
+            </div>
+            <h1>Descubre la cultura mexicana</h1>  
+        </section>
+
+        <div class="introduccion">
+            <h2>Introducción</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit ultrices montes semper, 
+                fermentum quis vitae ut fringilla nullam lectus accumsan rutrum eget, torquent congue eros nisl vulputate porta proin dui tempus. 
+                Mi tincidunt semper aliquam consequat molestie rhoncus fringilla, sodales fusce pellentesque dapibus id dignissim habitasse facilisi, 
+                porttitor litora hac condimentum himenaeos euismod. Eleifend euismod curae sapien magnis sodales faucibus per blandit potenti viverra, 
+                elementum netus scelerisque hac urna facilisis enim dui class accumsan quam, rhoncus venenatis dignissim egestas ultrices vel pharetra pulvinar semper.
+            </p>
+        </div>
+        <div class="contenedor-ctas">  
+            <div class="cta-festivales">
+                <img src="images/Festivales.jpg" alt="imagen pagina Festivales mexicanos">
+                <div class="cta1">
+                    <h1>FESTIVALES</h1>
+                    <p>informate sobre los festivales Mexicanos <br> que no te debes perder!</p>
+                    <a href="Festivales.html" class="boton">Explorar</a>             
+                </div>                
+            </div>
+
+            <div class="cta-gastronomia">
+                <div class="cta2">
+                    <h1>GASTRONOMIA</h1>
+                    <p>Descubre más sobre la cultura mexicana <br>
+                   aprendiendo sobre su gastronomía! 
+                    </p>
+                    <a href="Gastronomia.html" class="boton">Explorar</a> 
+                </div>
+                <img src="images/Gastronomia.png" alt="imagen pagina gastronomia mexicana">
+            </div>
+        </div>  
+    </main>
+
+    <!----------- Pie de pagina ------------->
+
+    <footer>
+        <div class="footer-alto">
+            <p>Lorem ipsum dolor sit amet consectetur <br>
+             adipisicing elit. Consectetur impedit incidunt <br> 
+             magni unde at culpa perferendis! Atque beatae cum quod, optio <br>
+             exercitationem quia temporibus ea eius sint repellat sunt sequi!
+            </p>                
+
+            <nav class="menu">
+                <a href="index.html" class="nav-link">> Inicio</a>
+                <a href="Acerca_de.html" class="nav-link">> Acerca de</a>
+                <a href="Festivales.html" class="nav-link">> Festivales</a>
+                <a href="Gastronomia.html" class="nav-link">> Cultura</a>
+            </nav>      
+        </div>
+
+        <div class="footer-bajo">
+            <a href="index.html" class="logo">
+                <img src="images/Logo.png" alt="Logo de la empresa">
+            </a>
+            <div class="redes-sociales">
+                <a href="#" class="instagram">
+                    <img src="images/Icono instagram.png" alt="Logo instagram">
+                </a>     
+                <a href="#" class="facebook">
+                    <img src="images/Icono Facebook.png" alt="Logo facebook">
+                </a>
+                <a href="#">
+                    <img src="images/Icono Twitter.png" alt="Logo twitter">        
+                </a>
+                <a href="#">
+                    <img src="images/Icono Youtube.png" alt="Logo youtube">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+</html>
